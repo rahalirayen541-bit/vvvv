@@ -1,2 +1,2 @@
-# vvvv
-vvvv
+# atast club
+JOIN US
